@@ -161,9 +161,15 @@ IPTV经典电影
 东森洋片
 东森超视
 iFilm
+MovieSphere
+Totalmusic Concerts
+Qello Concerts
+Graham Norton
 Avang TV
 Navahang TV
 PMC
+Fasion TV
+NASA
 
 🏀体育频道,#genre#
 广东体育
@@ -190,7 +196,8 @@ PMC
 风云足球
 足球频道
 魅力足球
-先锋乒羽
+FIFA
+
 Astro Badminton
 Sky Sport Tennis
 Tennis Channel
