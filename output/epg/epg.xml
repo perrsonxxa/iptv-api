@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261221072514 +0800">
+<tv date="20261221102809 +0800">
 	<channel id="三沙卫视">
 		<display-name lang="zh">三沙卫视</display-name>
 	</channel>
@@ -26909,6 +26909,15 @@
 	</programme>
 	<programme channel="NewTV超级体育" start="20261221143000 +0800" stop="20261221153000 +0800">
 		<title lang="zh">2026年世界羽联世界巡回赛总决赛-1（4K）</title>
+	</programme>
+	<programme channel="NewTV超级体育" start="20261221153000 +0800" stop="20261221170000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 冰舞</title>
+	</programme>
+	<programme channel="NewTV超级体育" start="20261221170000 +0800" stop="20261221180000 +0800">
+		<title lang="zh">运动一起赢</title>
+	</programme>
+	<programme channel="NewTV超级体育" start="20261221180000 +0800" stop="20261221183000 +0800">
+		<title lang="zh">体育新闻</title>
 	</programme>
 	<channel id="NewTV动作电影">
 		<display-name lang="zh">NewTV动作电影</display-name>
