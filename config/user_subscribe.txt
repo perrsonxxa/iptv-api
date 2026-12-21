@@ -139,6 +139,9 @@ https://raw.githubusercontent.com/perrsonxxa/guan/main/%E6%B2%B3%E5%8C%97%E8%81%
 https://raw.githubusercontent.com/perrsonxxa/perrson/main/20260407102921.txt #测试源
 https://raw.githubusercontent.com/perrsonxxa/perrson/main/20260407104805.txt #guan 测试源 可用
 https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt #好直播源
+http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/interface.m3u
+https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
+
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
