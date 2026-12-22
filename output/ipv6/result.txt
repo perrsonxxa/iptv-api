@@ -19,6 +19,7 @@ CCTV-5+,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?Guar
 CCTV-6,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226468/1.m3u8?
 CCTV-7,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?
 CCTV-7,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E2bEV_zkW1hRnWmsZq6rlbw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+CCTV-7,http://www.frankgb.cn:4022/udp/239.49.0.126:8000$订阅源
 CCTV-8,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?
 CCTV-9,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?
 CCTV-9,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EgdZMBjOTdDWVEgovFkZoew%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -39,6 +40,7 @@ CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
 CCTV-14,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?
 CCTV-14,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EgtTqPYLE5COifF-qvYi2Ig%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
+CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-15,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?
 CCTV-15,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EWyklhmFh7oMx-lG1tNUcSQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 CCTV-16,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227002/1.m3u8?
@@ -55,10 +57,10 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 第一剧场,http://61.184.46.85:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 第一剧场,http://112.234.23.157:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
 第一剧场,http://120.238.84.45:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
-第一剧场,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8$订阅源
 风云剧场,http://112.234.23.157:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 风云剧场,http://120.238.84.45:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
 风云剧场,https://mursor.ottiptv.cc/mcp/fyjc.m3u8$订阅源
+风云剧场,https://yshipin.pages.dev/play/cctvfyjc$订阅源
 怀旧剧场,http://60.2.190.206:4000/udp/239.253.93.252:6430
 怀旧剧场,http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
 怀旧剧场,https://mursor.ottiptv.cc/mcp/hjjc.m3u8$订阅源
@@ -103,11 +105,10 @@ CCTV-164K,http://74.91.26.218:82/live/cctv16hd.m3u8
 浙江卫视4K,http://ddns.xryo.cn:8888/udp/239.111.205.65:5140
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8$IPV4•线路12
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
-浙江卫视4K,https://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
-浙江卫视4K,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797847530-f9096e022b7523ae90ce6809173bd115-0-f36135e7e72c81c05270093a213a484d$订阅源
-浙江卫视4K,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
-浙江卫视4K,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8$订阅源
+浙江卫视4K,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797948335-dbb75e5429b117297f39ef08c8b73ff7-0-899721a26a79b0ba6fe3522029e11666$订阅源
+浙江卫视4K,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+浙江卫视4K,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 江苏卫视4K,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226897/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0BmO6uHF7WFoTed__Xr3NQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 江苏卫视4K,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226897/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0BmO6uHF7WFoTed__Xr3NQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 江苏卫视4K,http://rihou.cc:555/tv/江苏卫视4K
@@ -127,7 +128,6 @@ CCTV-164K,http://74.91.26.218:82/live/cctv16hd.m3u8
 山东卫视4K,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 山东卫视4K,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 山东卫视4K,http://ddns.xryo.cn:8888/udp/239.111.205.66:5140
-山东卫视4K,http://go.kdsvip.top/ysp/sdws$订阅源
 四川卫视4K,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226995/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EBQiz3wrGrpG0CUSRIJ-7Jg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 四川卫视4K,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226995/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EBQiz3wrGrpG0CUSRIJ-7Jg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 四川卫视4K,http://rihou.cc:555/tv/四川卫视4K
@@ -136,11 +136,10 @@ CCTV-164K,http://74.91.26.218:82/live/cctv16hd.m3u8
 河北卫视4K,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227014/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErSGjhI3DMaaAASPrbQJYTg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 河北卫视4K,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227014/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErSGjhI3DMaaAASPrbQJYTg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 河北卫视4K,https://event.pull.hebtv.com:443/live/live101.m3u8
+河北卫视4K,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 黑龙江卫视4K,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E7UiKL56-L86ihmTWaZ6csw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 黑龙江卫视4K,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E7UiKL56-L86ihmTWaZ6csw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 河南卫视4K,http://rihou.cc:555/tv/河南卫视4K
-河南卫视4K,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=fe778354d9af74321777ee23411b9d7b&wsTime=1797851185$订阅源
-河南卫视4K,http://go.kdsvip.top/ysp/henws$订阅源
 欢笑剧场4K,http://rihou.cc:555/tv/欢笑剧场4K
 CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 
@@ -176,16 +175,15 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 东南卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226991/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EQ6F5Mjgs0tJyEArWFL3vQA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 甘肃卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 甘肃卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227003/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ESco1zinvdUYzleEkXYhIvA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 广西卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227010/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EkAhb-89sxdm9fz6-heXCuw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 广西卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227010/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EkAhb-89sxdm9fz6-heXCuw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8$订阅源
 广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8$订阅源
+广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8$订阅源
 贵州卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227012/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EnqBF03rFwPucF8ODtWxLQQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 贵州卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227012/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EnqBF03rFwPucF8ODtWxLQQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 海南卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227029/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 海南卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227029/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-海南卫视,https://hainaniptv.pages.dev/play?id=13$订阅源
+海南卫视,http://hainan.lbds.us.ci/?id=13$订阅源
 河北卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227014/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErSGjhI3DMaaAASPrbQJYTg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 河北卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227014/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErSGjhI3DMaaAASPrbQJYTg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 河北卫视,https://event.pull.hebtv.com:443/live/live101.m3u8
@@ -200,7 +198,6 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 江西卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Ei6ZIpVizXlewg-YfGvH8dA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 辽宁卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226966/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E6qJH8Fd-zgCGx3P-Ce86cA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 辽宁卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226966/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E6qJH8Fd-zgCGx3P-Ce86cA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
 内蒙古卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227018/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErN_hoRDwApMKnJqiNHvn9w%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 内蒙古卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227018/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErN_hoRDwApMKnJqiNHvn9w%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 宁夏卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227003/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ESco1zinvdUYzleEkXYhIvA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -224,7 +221,6 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
 天津卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 天津卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227033/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EdeTB7OZ9G_VNJk5C3t96fQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 西藏卫视,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227033/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EdeTB7OZ9G_VNJk5C3t96fQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 新疆卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ExAUu61iVvo_xYbANWJhgXw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -236,7 +232,7 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 中天新闻,http://nmk.ioapk.com:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
 中天新闻,http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
 中天新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3
-中天新闻,http://ktpremium.world:2095/live/80996723/20332/870539.ts$订阅源
+中天新闻,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8$订阅源
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰中文,http://112.92.129.96:9898/hls/128/index.m3u8
 凤凰中文,http://cc.123.rr.kg/163189/fhzw
@@ -248,10 +244,9 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 凤凰中文,http://vapi.91kds.cc/live2/ifeng.m3u8?id=fhzwhd&apiKey=73c963d13814ce7d0e4743c5e7d033cc
 凤凰中文,http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
 凤凰中文,http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv
-凤凰中文,https://cdn6.cc.cd/163189/fhzw$IPV4•线路5
 凤凰中文,http://r.jdshipin.com/cCCzW$订阅源
+凤凰中文,https://cdn6.cc.cd/163189/fhzw$IPV4•线路5
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
-凤凰中文,http://ktpremium.world:2095/live/80996723/20332/25984.ts$订阅源
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰资讯,https://vcstiok.serv00.net/fhxyh.php?from=web&id=fhzx
@@ -260,9 +255,8 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 凤凰资讯,http://vapi.91kds.cc/live2/ifeng.m3u8?id=fhzxhd&apiKey=73c963d13814ce7d0e4743c5e7d033cc
 凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰资讯,http://r.jdshipin.com/0Rp07$订阅源
-凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
 凤凰资讯,https://cdn6.cc.cd/163189/fhzx$IPV4•线路6
-凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8$IPV4•线路14
+凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
 凤凰香港,http://zwg6818.vicp.net:28000/bysid/85
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 凤凰香港,http://115.44.140.170:18180/TV00000000000000000024@HHZT
@@ -271,44 +265,39 @@ CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
 凤凰香港,http://r.jdshipin.com/NfC0f$IPV4•线路3
-凤凰香港,http://r.jdshipin.com/yDoTN$订阅源
 凤凰香港,https://cdn6.cc.cd/163189/fhhk$订阅源
-凤凰香港,http://ktpremium.world:2095/live/80996723/20332/492400.ts$订阅源
-凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8$IPV4•线路11
+凤凰香港,http://r.jdshipin.com/yDoTN$订阅源
 翡翠台,https://10.fast.hidns.vip/163189/fct/
 翡翠台,http://116.77.239.26:44300/tsfile/live/0141_1.m3u8
 翡翠台,http://ali.hlspull.yximgs.com/live/tboxprofhwwqpthqyqtqqqxcxbfhqqfqvhdtqdvbtvqsqxqfsqqcvbctvbfc.flv
-翡翠台,http://r.jdshipin.com/qClQf$IPV4•线路1
+翡翠台,http://cdn5.163189.xyz/163189/fct4k$订阅源
+翡翠台,http://r.jdshipin.com/n90gt$订阅源
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/$订阅源
 翡翠台,http://r.jdshipin.com/GeWKr$IPV4•线路5
 翡翠台,https://cdn6.cc.cd/163189/fct$IPV4•线路10
 翡翠台,http://cdn5.163189.xyz/163189/jade$订阅源
-翡翠台,http://r.jdshipin.com/n90gt$订阅源
-翡翠台,http://cdn5.163189.xyz/163189/hlfct$订阅源
-翡翠台,http://r.jdshipin.com/qrfbg$IPV4•线路2
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/$订阅源
+翡翠台,http://r.jdshipin.com/qClQf$IPV4•线路1
 翡翠台,http://cdn5.163189.xyz/163189/fct2$订阅源
-翡翠台,https://cdn3.indevs.in/stream/live/hlt/$订阅源
 翡翠台,http://r.jdshipin.com/62WM7$IPV4•线路3
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/$订阅源
+翡翠台,https://cdn3.indevs.in/stream/live/hlt/$订阅源
+翡翠台,http://r.jdshipin.com/qrfbg$IPV4•线路2
 明珠台,https://iptv.yang-1989.xyz/hk/6bxxj8.m3u8$订阅源
+明珠台,http://r.jdshipin.com/jUx8K$订阅源
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$IPV4•线路10
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/stream_0.php$IPV4•线路9
 明珠台,http://r.jdshipin.com/ZQ4kN$IPV4•线路1
-明珠台,http://r.jdshipin.com/jUx8K$订阅源
 明珠台,https://10.fast.hidns.vip/163189/mzt/$订阅源
-明珠台,http://ktpremium.world:2095/live/80996723/20332/492386.ts$订阅源
-明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8$IPV4•线路8
 寰宇新闻,http://rihou.cc:555/tv/寰宇新闻
 寰宇新闻,http://4gtv.cnlive.club/channel/n4da4274/index.m3u8?q=1782639885837
 寰宇新闻,http://jnzq.ohoyee.com:9080/live/332123-hyxw.m3u8
 寰宇新闻,http://jnzq.ohoyee.com:9080/live/xiangjiaoge-hyxw.m3u8
-寰宇新闻,http://ktpremium.world:2095/live/80996723/20332/857803.ts$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
-TVBS亚洲,http://ktpremium.world:2095/live/80996723/20332/25986.ts$IPV4•线路4
+TVBS亚洲,https://tv123.cc.cd/live.php?ch=2352&sid=01d3b5126a0f9f9ceacf11f6b1859bcf&exp=1797966654&sig=ce7d4fc8c7afdec1dd75165b9404bf154ede18cac43a3159de05de1e8d1862cc$IPV4•线路11
 纬来体育,https://iptv.yang-1989.xyz/tw/kmph6w.m3u8$IPV4•线路8
-纬来体育,http://ktpremium.world:2095/live/80996723/20332/877044.ts$订阅源
+纬来体育,https://tv123.cc.cd/live.php?ch=2364&sid=01d3b5126a0f9f9ceacf11f6b1859bcf&exp=1797966654&sig=9f3ce644de3aaa9d00b96930626c0e59d69d019e3341f599b8832f89b269d4c6$IPV4•线路11
 纬来育乐,https://iptv.yang-1989.xyz/tw/x4ut7k.m3u8$IPV4•线路3
 纬来育乐,https://tv123.cc.cd/live.php?ch=2557&sid=11741da294b3df16d3d9fc6bd5cad92f&exp=1797702635&sig=87fbbf1ed1adf55b93b2dbda996f4ea021dc4b6f2e63cf36c322422b48c47ed0$IPV4•线路8
 三立台湾,http://ktpremium.world:2095/live/80996723/20332/1113874.ts$订阅源
@@ -318,26 +307,20 @@ TVBS亚洲,http://ktpremium.world:2095/live/80996723/20332/25986.ts$IPV4•线�
 中视,http://211.72.174.95:8113/0.ts
 中视,http://220.135.241.47:8301/0.ts
 中视,rtmp://f13h.mine.nu/sat/tv091
-中视,http://ktpremium.world:2095/live/80996723/20332/515019.ts$订阅源
 华视新闻,http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837
 华视新闻,http://www.kaniptv.cn/ua3.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&mode=1&hls=aHR0cDovLzQ5LjIzMi4xNDMuMTc3OjgwL3B5eGcvZXhwb3J0LnBocD9pZD00NSZrZXk9JTJBJTJBJTJBJTJB
-无线新闻,https://cdn6.cc.cd/163189/wxxw$IPV4•线路6
-无线新闻,http://cdn5.163189.xyz/163189/wxxw$订阅源
-无线新闻,http://r.jdshipin.com/CkuBd$订阅源
-无线新闻,https://cdn6.cc.cd/163189/wxxwt$IPV4•线路5
-无线新闻,http://cdn5.163189.xyz/163189/wxxwt$订阅源
 无线新闻,https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbnews-tvbanywhereus/playlist.m3u8$IPV4•线路6
-无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=inews$IPV4•线路13
-无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=c$IPV4•线路5
-无线新闻,http://ktpremium.world:2095/live/80996723/20332/492389.ts$订阅源
+无线新闻,https://cdn6.cc.cd/163189/wxxw$IPV4•线路6
+无线新闻,http://r.jdshipin.com/CkuBd$订阅源
+无线新闻,http://cdn5.163189.xyz/163189/wxxwt$订阅源
+无线新闻,http://cdn5.163189.xyz/163189/wxxw$订阅源
+无线新闻,https://cdn6.cc.cd/163189/wxxwt$IPV4•线路5
 三立新闻,http://ktpremium.world:2095/live/80996723/20332/515184.ts$订阅源
 三立新闻,http://ktpremium.world:2095/live/80996723/20332/515185.ts$订阅源
 东森综合,https://iptv.yang-1989.xyz/tw/3xms9k.m3u8$IPV4•线路4
-东森综合,http://ktpremium.world:2095/live/80996723/20332/1003297.ts$订阅源
-东森超视,http://ktpremium.world:2095/live/80996723/20332/877045.ts$订阅源
+东森超视,https://tv123.cc.cd/live.php?ch=2362&sid=01d3b5126a0f9f9ceacf11f6b1859bcf&exp=1797966654&sig=1ea9dcef4af1b4161c03ab0244a8f30fd52515333eb1ae4ddcf85b27e236ef8f$IPV4•线路11
 东森电影,https://iptv.yang-1989.xyz/tw/zvtwt6.m3u8$IPV4•线路13
 靖天资讯,http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv065
-靖天资讯,http://ktpremium.world:2095/live/80996723/20332/918596.ts$订阅源
 星卫娱乐,https://live.metshop.top/douyu/9403712$IPV4•线路1
 
 🎬电影频道,#genre#
@@ -345,25 +328,20 @@ CHC家庭影院,http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&pla
 CHC家庭影院,http://61.184.46.85:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 CHC动作电影,http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 纬来电影,https://iptv.yang-1989.xyz/tw/s5v4aq.m3u8$IPV4•线路8
-纬来电影,http://ktpremium.world:2095/live/80996723/20332/515159.ts$订阅源
-纬来电影,http://ktpremium.world:2095/live/80996723/20332/900848.ts$订阅源
 靖天映画,http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv055
-靖天映画,http://ktpremium.world:2095/live/80996723/20332/900862.ts$订阅源
+靖天映画,https://tv123.cc.cd/live.php?ch=2550&sid=01d3b5126a0f9f9ceacf11f6b1859bcf&exp=1797966654&sig=e43f3947410514bfe8a02a6cf72614178906da7c3fe86a7f2c2892c99f6a1ab6$IPV4•线路11
 靖天戏剧,http://serv00.bkpcp.top/litv3.php?id=4gtv-4gtv058
 靖天戏剧,http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv058
-靖天戏剧,http://ktpremium.world:2095/live/80996723/20332/918600.ts$订阅源
 经典电影,http://zb.xmzb.xyz/888.php?id=be一一经典电影
 经典电影,http://113.25.252.226:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 经典电影,https://goodiptv.club/douyu/6091425$订阅源
 天映经典,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8$订阅源
-天映经典,https://cdn3.indevs.in/stream/live/ccm/$订阅源
 天映经典,http://cdn5.163189.xyz/163189/ccm2$订阅源
+天映经典,https://cdn3.indevs.in/stream/live/ccm/$订阅源
 无线星河,http://r.jdshipin.com/Voac4$订阅源
-无线星河,http://ktpremium.world:2095/live/80996723/20332/492384.ts$订阅源
 星空卫视,http://122.224.58.42:85/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 星空卫视,http://49.234.31.101:7033/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
-东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8$订阅源
 iFilm,https://live.presstv.co.uk/hls/ifilmfa_4_482/index.m3u8
 iFilm,https://live-aburayhan1113.telewebion.ir/ek/ifilm/live/1080p/index.m3u8
 iFilm,https://live-aburayhan1111.telewebion.ir/ek/ifilm/live/720p/index.m3u8
@@ -391,9 +369,9 @@ NASA,https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailo
 广东体育,http://www.yahao.host:4022/udp/239.77.0.112:5146
 广东体育,http://yanshifen.top:8889/udp/239.77.0.112:5146
 广东体育,http://wmh.wmh.ink:6633/udp/239.77.0.112:5146
-广东体育,http://cdn5.163189.xyz/163189/gdty$订阅源
 广东体育,http://r.jdshipin.com/LiYdg$IPV4•线路1
 广东体育,https://2.fast.hidns.vip/163189/gdty$IPV4•线路5
+广东体育,http://cdn5.163189.xyz/163189/gdty$订阅源
 五星体育,https://cdn15.163189.xyz/163189/wxty$订阅源
 风云足球,http://173.208.187.18:82/live/fyzq.m3u8?jsbt=1760355398&jsbk=d838949ce8ba43fabfa8e16a02449bcf
 风云足球,http://173.208.187.18:82/live/fyzq.m3u8?jsbt=1760496962&jsbk=5b91869c876cff30aa885075cffa7b45
@@ -422,10 +400,10 @@ Tennis Channel,https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 🏛海外新闻,#genre#
 CGTN,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226987/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eb26wc0XXKkqPiVtXlNQMiQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 CGTN,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227030/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EWR3JI0iklU2klIzSzhH6nA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb/playlist.m3u8$订阅源
+CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8$订阅源
 CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8$订阅源
 CGTN,https://0472.org/hls/cgtn.m3u8$订阅源
-CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8$订阅源
-CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb/playlist.m3u8$订阅源
 BBC News,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 BBC News,https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
 BBC News,https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.mpd
@@ -450,6 +428,10 @@ CNN International,https://tvsen6.aynaott.com/cnn/index.m3u8
 CNN International,https://jmp2.uk/stvp-GBBD1900008O3
 CNN International,https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8
 CNN International,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+CNN International,https://jmp2.uk/stvp-CHBD800001D0$订阅源
+CNN International,https://jmp2.uk/stvp-GBBD8000016N$订阅源
+CNN International,https://jmp2.uk/stvp-ATBD800001VA$订阅源
+CNN International,https://jmp2.uk/stvp-DEBD800001S4$订阅源
 DW English,https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 DW English,https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
 DW English,http://stream.mcquack.net/440/index.m3u8
@@ -459,8 +441,8 @@ Reuters,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c
 Reuters,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
 Reuters,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
 Reuters,https://jmp2.uk/stvp-DEBD4900001QV$订阅源
-Reuters,https://jmp2.uk/stvp-GBBD4900001RG$订阅源
 Reuters,https://jmp2.uk/stvp-FRBD490000195$订阅源
+Reuters,https://jmp2.uk/stvp-GBBD4900001RG$订阅源
 NDTV,https://fta.ektv.in/live/107/107_0.m3u8
 NDTV,https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
 NDTV,https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/ndtv24x7master.m3u8
@@ -473,6 +455,7 @@ ABC News,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3f
 ABC News,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_6.m3u8
 ABC News,https://stream.ottlive.co.in/abcnews/index.m3u8
 ABC News,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8$订阅源
+ABC News,https://c.mjh.nz/abc-nsw.m3u8$订阅源
 Fox News,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/31684.ts
 Fox News,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671650.ts
 Fox News,https://tvsen6.aynaott.com/foxnews/index.m3u8
@@ -507,12 +490,12 @@ Al Jazeera English,https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
 Al Jazeera English,https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
 Al Jazeera English,https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 Al Jazeera English,http://170.83.16.50/ALJAZEERA/index.m3u8
-CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8$订阅源
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8$订阅源
 CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$订阅源
+CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8$订阅源
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8$订阅源
-CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd$订阅源
 CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8$订阅源
+CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd$订阅源
 Tehran TV,https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
 Tehran TV,https://live-aburayhan1108.telewebion.ir/ek/tehran/live/1080p/index.m3u8
 Tehran TV,https://live-aburayhan1103.telewebion.ir/ek/tehran/live/720p/index.m3u8
@@ -531,8 +514,8 @@ TRT World,https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
 TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 TRT World,https://fta.ektv.in/live/416/master.m3u8
 RT News,https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
-RT News,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8$订阅源
 RT News,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist1080P.m3u8$订阅源
+RT News,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8$订阅源
 RT News,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist720p.m3u8$订阅源
 RT News,https://rt-glb.rttv.com/live/rtnews/playlist.m3u8$订阅源
 RT News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8$订阅源
@@ -564,17 +547,13 @@ Tin TV,https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 Tin TV,https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8
 
 🪁动画频道,#genre#
-金鹰卡通,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODY1MjQ1JnV1aWQ9ZGVmODFiYzk0ZmFiNGEyNTkwNzc5NDAwOGMyMGY0NTgmcz0zMTEyYTAyN2FmYjE4ZDM3MjhmMjliZjU3ODU4ZjdiNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8$订阅源
+金鹰卡通,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTc2ODQ1JnV1aWQ9MjRjMTM4MWIxYTE0NDQ3MWE2ODNkMmIxYjcwZGIzMjgmcz05NTZjZDRhN2RkMzc2MjRiYzc5NDQ3YzQ5MjNmNmQ1YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8$订阅源
 24H国漫热播,https://www.goodiptv.club/yy/1353937086$订阅源
-浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8$订阅源
-浙江少儿,http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8$订阅源
 七龙珠,https://live.metshop.top/huya/11601966$订阅源
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
 中华小当家,https://huyazhibo.de5.net/?id=30613314$订阅源
 猫和老鼠,https://huyazhibo.de5.net/?id=11352879$订阅源
 经典动漫,https://www.goodiptv.club/yy/24180320$订阅源
-经典动漫,https://www.goodiptv.club/yy/22777075$订阅源
-蜡笔小新,https://huyazhibo.de5.net/?id=11352970$订阅源
 漫画解说,https://www.goodiptv.club/douyu/5907076$订阅源
 漫画解说,https://mursor.ottiptv.cc/yy/1382735568$订阅源
 
@@ -585,4 +564,4 @@ CCTV-15,http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?Guar
 风云音乐,http://120.238.84.45:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 
 🕘️更新时间,#genre#
-2026-12-21 19:10:20,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
+2026-12-22 23:05:12,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
