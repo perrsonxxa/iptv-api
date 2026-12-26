@@ -1,5 +1,26 @@
 # 这是订阅源列表，每行一个订阅地址
 # This is a list of subscription sources, with one subscription address per line
+# https://raw.githubusercontent.com/alenin-zhang/IPTV/refs/heads/main/lenin.txt
+# http://rihou.cc:555/gggg.nzk
+# https://live.izbds.com/tv/iptv4.txt
+  # https://gitee.com/bighello/iptv2024/raw/master/all520.m3u
+    # https://gitee.com/xxy002/zhiboyuan/raw/master/dsy
+   # https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/IPTV.m3u
+   # https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u
+   # https://raw.githubusercontent.com/PizazzGY/TVBox_warehouse/main/live.txt
+    # https://fm1077.serv00.net/SmartTV.m3u
+    # https://iptv.b2og.com/txt/fmml_ipv6.txt
+# https://github.com/FunctionError/PiratesTv/raw/main/combined_playlist.m3u
+# https://raw.githubusercontent.com/wcb1969/iptv/main/TV2025
+# https://github.com/Thuzinheine/IPTV-2026/raw/main/m3u/ipv6.m3u
+# https://github.com/kimwang1978/collect-txt/raw/main/bbxx.txt
+# https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/电视家.m3u
+# https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cctv.m3u
+# https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u
+# https://tvpass.org/playlist/m3u
+# https://raw.bgithub.xyz/PizazzGY/TV/master/output/user_result.txt
+# https://gitee.com/xxy002/zhiboyuan/raw/master/dsy
+# https://gh-proxy.org/github.com/lalifeier/IPTV/raw/main/m3u/IPTV.m3u
 https://raw.githubusercontent.com/perrsonxxa/perrson/main/%E5%A4%AE%E5%8D%AB%2B%E6%B2%B3%E5%8C%97%E7%A7%BB%E5%8A%A8%2B%E5%9B%9B%E5%B7%9D.TXT.txt #央卫+河北移动+四川.TXT
 https://github.com/perrsonxxa/perrson/raw/main/%E8%BE%83%E5%A5%BD%E7%9B%B4%E6%92%AD%E6%BA%90.txt # 较好直播源
 https://raw.githubusercontent.com/adminouyang/231006/refs/heads/main/py/%E4%BC%98%E8%B4%A8%E6%BA%90/output/ipv4/result.txt
@@ -76,7 +97,6 @@ https://github.com/hujingguang/ChinaIPTV/raw/main/Global.m3u8
 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%8F%B0%E6%B9%BE%E9%A6%99%E6%B8%AF%E6%BE%B3%E9%97%A8202506.m3u
 https://gist.githubusercontent.com/inkss/0cf33e9f52fbb1f91bc5eb0144e504cf/raw/ipv6.m3u
 https://raw.githubusercontent.com/RaycornM/TVbox-IPTV/main/Tivi.txt
-https://raw.githubusercontent.com/zzgpy1/ipv6-iptv/master/tv/iptv4.txt
 https://github.com/hexinchuang/iptv/raw/master/output/user_result.txt
 https://github.com/Rivens7/Livelist/raw/main/CCTV.m3u
 https://live.hacks.tools/tv/iptv4.txt
@@ -121,27 +141,7 @@ https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt #好直播源
 http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/interface.m3u
 https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
 
-# https://raw.githubusercontent.com/alenin-zhang/IPTV/refs/heads/main/lenin.txt
-# http://rihou.cc:555/gggg.nzk
-# https://live.izbds.com/tv/iptv4.txt
-  # https://gitee.com/bighello/iptv2024/raw/master/all520.m3u
-    # https://gitee.com/xxy002/zhiboyuan/raw/master/dsy
-   # https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/IPTV.m3u
-   # https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u
-   # https://raw.githubusercontent.com/PizazzGY/TVBox_warehouse/main/live.txt
-    # https://fm1077.serv00.net/SmartTV.m3u
-    # https://iptv.b2og.com/txt/fmml_ipv6.txt
-# https://github.com/FunctionError/PiratesTv/raw/main/combined_playlist.m3u
-# https://raw.githubusercontent.com/wcb1969/iptv/main/TV2025
-# https://github.com/Thuzinheine/IPTV-2026/raw/main/m3u/ipv6.m3u
-# https://github.com/kimwang1978/collect-txt/raw/main/bbxx.txt
-# https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/电视家.m3u
-# https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cctv.m3u
-# https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u
-# https://tvpass.org/playlist/m3u
-# https://raw.bgithub.xyz/PizazzGY/TV/master/output/user_result.txt
-# https://gitee.com/xxy002/zhiboyuan/raw/master/dsy
-# https://gh-proxy.org/github.com/lalifeier/IPTV/raw/main/m3u/IPTV.m3u
+# https://raw.githubusercontent.com/zzgpy1/ipv6-iptv/master/tv/iptv4.txt
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
@@ -150,13 +150,13 @@ https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
 #https://github.com/iptvjs/iptv-api/raw/master/output/user_result.txt
 # https://github.com/perrsonxxa/iptv-api/raw/master/output/user_result-GAT.txt
 #https://raw.githubusercontent.com/yaoxieyoulei/YYKM_assets/main/webview.m3u
+# https://gitee.com/wuyuboLive/live/raw/master/%E5%8C%97%E4%BA%ACipv6-seek.m3u
+# https://raw.githubusercontent.com/YueChan/Live/main/Global.m3u
 https://github.com/perrsonxxa/iptv-api/raw/master/config/BJ%20IPV6.txt   #北京好用IPV6
 https://github.com/perrsonxxa/perrson/raw/main/white.txt
 https://live.hacks.tools/iptv/categories/news.m3u
-https://live.hacks.tools/iptv/languages/fas.m3u
 https://raw.githubusercontent.com/perrsonxxa/beijing/main/%E6%B5%B7%E5%A4%96%E8%87%AA%E7%94%A8.m3u # 海外自用
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir.m3u
 https://github.com/perrsonxxa/iptv-api/raw/master/config/iran.m3u
 
-# https://gitee.com/wuyuboLive/live/raw/master/%E5%8C%97%E4%BA%ACipv6-seek.m3u
-# https://raw.githubusercontent.com/YueChan/Live/main/Global.m3u
+# https://live.hacks.tools/iptv/languages/fas.m3u
